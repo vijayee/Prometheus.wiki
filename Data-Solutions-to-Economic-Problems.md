@@ -1,1 +1,1 @@
-Without accurate access to information
+Without accurate access to information it is hard to solve any problem facing humanity. The most prevalent issue of humanity is scarcity of resources. The scarcity most of the world is facing is entirely fictitious. There a no more or less  resources than their have ever been but the scarcity of currency/credit/capital is defining the scarcity of access for people to resource. Currency is only an idea and its scarcity it only relevant in the mind of humans.
